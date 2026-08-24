@@ -1,0 +1,399 @@
+$ cross-env NODE_OPTIONS=--max-old-space-size=4096 vite
+╭─────────────────────────────────────────────╮
+│ 您好! 欢迎使用 pure-admin 开源项目          │
+│ 我们为您精心准备了下面两个贴心的保姆级文档  │
+│ https://pure-admin.cn                       │
+│ https://pure-admin-utils.netlify.app        │
+╰─────────────────────────────────────────────╯
+
+  [32m[1mVITE[22m v7.3.6[39m  [2mready in [0m[1m25570[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m8848[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://192.168.0.100:[1m8848[22m/[39m
+[2m19:53:36[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/router/modules/admin.ts[22m
+[2m19:53:41[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/router/modules/admin.ts[22m
+[2m19:53:45[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/router/modules/distributor.ts[22m
+[2m19:53:49[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/router/modules/distributor.ts[22m
+[2m19:53:54[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/style/tailwind.css[22m
+[2m19:53:57[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/style/tailwind.css[22m
+[2m19:54:03[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/style/tailwind.css[22m
+[2m19:54:08[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/style/tailwind.css[22m
+[2m19:54:16[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/style/tailwind.css[22m
+[2m19:54:19[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/style/tailwind.css[22m
+[2m19:54:24[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/style/tailwind.css[22m
+[2m19:54:29[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/style/tailwind.css[22m
+[2m19:54:33[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/style/tailwind.css[22m
+[2m19:54:43[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/style/tailwind.css[22m
+[2m19:55:03[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/style/tailwind.css[22m
+[2m20:09:16[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/views/distributor/customers/index.vue, /src/style/tailwind.css[22m
+[2m20:09:17[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/views/distributor/customers/index.vue, /src/style/tailwind.css[22m
+[2m20:18:07[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/views/admin/customers/index.vue, /src/style/tailwind.css[22m
+[2m20:18:08[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/views/distributor/customers/index.vue, /src/style/tailwind.css[22m
+[2m20:18:18[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/views/admin/customers/index.vue, /src/style/tailwind.css[22m
+[2m20:18:19[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/views/distributor/customers/index.vue, /src/style/tailwind.css[22m
+[2m20:22:31[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/views/admin/customers/index.vue, /src/style/tailwind.css[22m
+[2m20:22:43[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/views/admin/customers/index.vue, /src/style/tailwind.css[22m
+[2m20:38:04[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/style/tailwind.css, /src/views/admin/distributors/index.vue[22m
+[2m20:38:05[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/style/tailwind.css[22m
+[2m20:38:06[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/views/admin/distributors/index.vue, /src/style/tailwind.css[22m
+[2m20:38:10[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/views/admin/distributors/index.vue, /src/style/tailwind.css[22m
+[2m20:38:11[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/views/admin/distributors/index.vue, /src/style/tailwind.css[22m
+[2m21:33:05[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/router/modules/distributor.ts[22m
+[2m21:33:12[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/views/distributor/dashboard/index.vue, /src/style/tailwind.css[22m
+[2m21:33:17[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/views/distributor/dashboard/index.vue, /src/style/tailwind.css[22m
+[2m22:12:21[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/style/tailwind.css, /src/views/admin/pricing/customer.vue, /src/views/admin/models/index.vue[22m
+[2m22:12:23[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/style/tailwind.css, /src/views/admin/pricing/customer.vue, /src/views/admin/models/index.vue[22m
+[2m22:12:24[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/style/tailwind.css[22m
+[2m22:12:31[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/views/admin/models/index.vue, /src/style/tailwind.css[22m
+[2m22:12:34[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/views/admin/models/index.vue, /src/style/tailwind.css[22m
+[2m22:12:35[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/views/admin/models/index.vue, /src/style/tailwind.css[22m
+[2m22:12:39[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/views/admin/models/index.vue, /src/style/tailwind.css[22m
+[2m22:12:40[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/views/admin/models/index.vue, /src/style/tailwind.css[22m
+[2m22:12:41[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/views/admin/models/index.vue, /src/style/tailwind.css[22m
+[2m22:12:42[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/views/admin/models/index.vue, /src/style/tailwind.css[22m
+[2m22:12:47[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/views/admin/models/index.vue, /src/style/tailwind.css[22m
+[2m22:12:48[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/views/admin/models/index.vue, /src/style/tailwind.css[22m
+[2m22:12:49[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/views/admin/models/index.vue, /src/style/tailwind.css[22m
+[2m23:02:04[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/style/tailwind.css[22m
+[2m23:02:09[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/style/tailwind.css, /src/views/admin/pricing/customer.vue[22m
+[2m23:02:14[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/views/admin/models/index.vue, /src/style/tailwind.css[22m
+[2m23:02:15[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/views/admin/models/index.vue, /src/style/tailwind.css[22m
+[2m23:02:17[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/views/admin/models/index.vue, /src/style/tailwind.css[22m
+[2m23:02:18[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/views/admin/models/index.vue, /src/style/tailwind.css[22m
+[2m23:02:24[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/views/admin/models/index.vue, /src/style/tailwind.css[22m
+[2m23:02:26[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/views/admin/models/index.vue, /src/style/tailwind.css[22m
+[2m23:02:27[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/views/admin/models/index.vue, /src/style/tailwind.css[22m
+[2m23:02:29[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/views/admin/models/index.vue, /src/style/tailwind.css[22m
+[2m23:02:30[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/views/admin/models/index.vue, /src/style/tailwind.css[22m
+[2m23:02:37[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/views/admin/models/index.vue, /src/style/tailwind.css[22m
+[2m23:02:40[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/views/admin/models/index.vue, /src/style/tailwind.css[22m
+[2m23:02:54[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/views/admin/pricing/customer.vue, /src/style/tailwind.css[22m
+[2m23:02:56[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/views/admin/pricing/customer.vue, /src/style/tailwind.css[22m
+[2m23:02:58[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/views/admin/pricing/customer.vue, /src/style/tailwind.css[22m
+[2m23:02:59[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/views/admin/pricing/customer.vue, /src/style/tailwind.css[22m
+[2m23:03:03[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/style/tailwind.css[22m
+[2m23:03:04[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/views/admin/pricing/customer.vue, /src/style/tailwind.css[22m
+[2m23:43:59[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/style/tailwind.css[22m
+[2m23:44:03[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/style/tailwind.css[22m
+[2m23:44:11[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/style/tailwind.css, /src/views/admin/pricing/customer.vue, /src/views/admin/models/index.vue[22m
+[2m23:44:14[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/style/tailwind.css, /src/views/admin/pricing/customer.vue, /src/views/admin/models/index.vue[22m
+[2m23:44:25[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/style/tailwind.css, /src/views/admin/pricing/customer.vue, /src/views/admin/models/index.vue[22m
+[2m23:45:39[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/views/admin/models/components/DefaultPriceSetting.vue[22m
+[2m23:45:40[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /get-async-routes[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1194:18)
+    at afterConnectMultiple (node:net:1784:7)
+[2m23:45:41[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /admin/inspiration/applications?page=1&pageSize=10&status=pending[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1194:18)
+    at afterConnectMultiple (node:net:1784:7)
+[2m23:45:42[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/views/admin/models/index.vue, /src/style/tailwind.css[22m
+[2m23:45:46[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/views/admin/models/index.vue, /src/style/tailwind.css[22m
+[2m23:45:50[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/views/admin/models/index.vue, /src/style/tailwind.css[22m
+[2m23:45:53[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/views/admin/models/index.vue, /src/style/tailwind.css[22m
+[2m23:45:59[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/views/admin/models/index.vue, /src/style/tailwind.css[22m
+[2m23:46:06[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/views/admin/models/index.vue, /src/style/tailwind.css[22m
+[2m23:46:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/views/admin/models/index.vue, /src/style/tailwind.css[22m
+[2m23:46:17[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/views/admin/models/index.vue, /src/style/tailwind.css[22m
+[2m23:46:22[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/views/admin/models/index.vue, /src/style/tailwind.css[22m
+[2m23:46:30[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/views/admin/models/index.vue, /src/style/tailwind.css[22m
+[2m23:46:33[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/views/admin/models/index.vue, /src/style/tailwind.css[22m
+[2m23:46:37[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/views/admin/models/index.vue, /src/style/tailwind.css[22m
+[2m23:46:42[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/views/admin/models/index.vue, /src/style/tailwind.css[22m
+[2m23:46:54[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/views/admin/models/index.vue, /src/style/tailwind.css[22m
+[2m23:49:44[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/style/tailwind.css, /src/views/admin/pricing/customer.vue, /src/views/admin/models/index.vue[22m
+[2m23:49:49[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/views/admin/pricing/customer.vue, /src/style/tailwind.css[22m
+[2m23:49:53[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/views/admin/pricing/customer.vue, /src/style/tailwind.css[22m
+[2m23:50:00[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/views/admin/pricing/customer.vue, /src/style/tailwind.css[22m
+[2m23:50:10[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/views/admin/pricing/customer.vue, /src/style/tailwind.css[22m
+[2m23:50:15[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/views/admin/pricing/customer.vue, /src/style/tailwind.css[22m
+[2m23:50:18[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/views/admin/pricing/customer.vue, /src/style/tailwind.css[22m
+[2m23:50:26[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/views/admin/pricing/customer.vue, /src/style/tailwind.css[22m
+[2m23:51:14[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /get-async-routes[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1194:18)
+    at afterConnectMultiple (node:net:1784:7)
+[2m23:51:15[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /admin/inspiration/applications?page=1&pageSize=10&status=pending[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1194:18)
+    at afterConnectMultiple (node:net:1784:7)
+[2m23:51:23[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /get-async-routes[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1194:18)
+    at afterConnectMultiple (node:net:1784:7)
+[2m23:51:23[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /admin/inspiration/applications?page=1&pageSize=10&status=pending[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1194:18)
+    at afterConnectMultiple (node:net:1784:7)
+[2m23:51:27[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /get-async-routes[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1194:18)
+    at afterConnectMultiple (node:net:1784:7)
+[2m23:51:27[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /admin/inspiration/applications?page=1&pageSize=10&status=pending[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1194:18)
+    at afterConnectMultiple (node:net:1784:7)
+[2m23:51:34[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /get-async-routes[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1194:18)
+    at afterConnectMultiple (node:net:1784:7)
+[2m23:51:34[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /admin/inspiration/applications?page=1&pageSize=10&status=pending[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1194:18)
+    at afterConnectMultiple (node:net:1784:7)
+[2m23:51:39[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /get-async-routes[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1194:18)
+    at afterConnectMultiple (node:net:1784:7)
+[2m23:51:40[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /admin/inspiration/applications?page=1&pageSize=10&status=pending[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1194:18)
+    at afterConnectMultiple (node:net:1784:7)
+[2m23:51:44[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /get-async-routes[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1194:18)
+    at afterConnectMultiple (node:net:1784:7)
+[2m23:51:45[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /admin/inspiration/applications?page=1&pageSize=10&status=pending[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1194:18)
+    at afterConnectMultiple (node:net:1784:7)
+[2m23:51:49[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /get-async-routes[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1194:18)
+    at afterConnectMultiple (node:net:1784:7)
+[2m23:51:49[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /admin/inspiration/applications?page=1&pageSize=10&status=pending[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1194:18)
+    at afterConnectMultiple (node:net:1784:7)
+[2m23:51:56[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /get-async-routes[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1194:18)
+    at afterConnectMultiple (node:net:1784:7)
+[2m23:51:57[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /admin/inspiration/applications?page=1&pageSize=10&status=pending[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1194:18)
+    at afterConnectMultiple (node:net:1784:7)
+[2m23:52:02[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /get-async-routes[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1194:18)
+    at afterConnectMultiple (node:net:1784:7)
+[2m23:52:03[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /admin/inspiration/applications?page=1&pageSize=10&status=pending[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1194:18)
+    at afterConnectMultiple (node:net:1784:7)
+[2m23:52:09[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /get-async-routes[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1194:18)
+    at afterConnectMultiple (node:net:1784:7)
+[2m23:52:09[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /admin/inspiration/applications?page=1&pageSize=10&status=pending[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1194:18)
+    at afterConnectMultiple (node:net:1784:7)
+[2m23:52:16[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /get-async-routes[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1194:18)
+    at afterConnectMultiple (node:net:1784:7)
+[2m23:52:16[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /admin/inspiration/applications?page=1&pageSize=10&status=pending[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1194:18)
+    at afterConnectMultiple (node:net:1784:7)
+[2m23:52:21[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /get-async-routes[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1194:18)
+    at afterConnectMultiple (node:net:1784:7)
+[2m23:52:22[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /admin/inspiration/applications?page=1&pageSize=10&status=pending[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1194:18)
+    at afterConnectMultiple (node:net:1784:7)
+[2m23:52:30[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /get-async-routes[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1194:18)
+    at afterConnectMultiple (node:net:1784:7)
+[2m23:52:31[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /admin/inspiration/applications?page=1&pageSize=10&status=pending[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1194:18)
+    at afterConnectMultiple (node:net:1784:7)
+[2m23:52:39[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /get-async-routes[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1194:18)
+    at afterConnectMultiple (node:net:1784:7)
+[2m23:52:40[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /admin/inspiration/applications?page=1&pageSize=10&status=pending[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1194:18)
+    at afterConnectMultiple (node:net:1784:7)
+[2m23:52:41[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /get-async-routes[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1194:18)
+    at afterConnectMultiple (node:net:1784:7)
+[2m23:52:42[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /admin/inspiration/applications?page=1&pageSize=10&status=pending[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1194:18)
+    at afterConnectMultiple (node:net:1784:7)
+[2m23:52:43[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /get-async-routes[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1194:18)
+    at afterConnectMultiple (node:net:1784:7)
+[2m23:52:43[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /admin/inspiration/applications?page=1&pageSize=10&status=pending[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1194:18)
+    at afterConnectMultiple (node:net:1784:7)
+[2m23:53:15[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /get-async-routes[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1194:18)
+    at afterConnectMultiple (node:net:1784:7)
+[2m23:53:16[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /admin/inspiration/applications?page=1&pageSize=10&status=pending[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1194:18)
+    at afterConnectMultiple (node:net:1784:7)
+[2m23:53:32[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /get-async-routes[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1194:18)
+    at afterConnectMultiple (node:net:1784:7)
+[2m23:53:32[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /admin/inspiration/applications?page=1&pageSize=10&status=pending[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1194:18)
+    at afterConnectMultiple (node:net:1784:7)
+[2m23:54:00[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /get-async-routes[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1194:18)
+    at afterConnectMultiple (node:net:1784:7)
+[2m23:54:00[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /admin/inspiration/applications?page=1&pageSize=10&status=pending[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1194:18)
+    at afterConnectMultiple (node:net:1784:7)
+[2m23:54:46[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /admin/settings/model-defaults[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1194:18)
+    at afterConnectMultiple (node:net:1784:7)
+[2m23:54:46[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /admin/models?page=1&pageSize=10[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1194:18)
+    at afterConnectMultiple (node:net:1784:7)
+[2m23:54:46[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /admin/models/provider-options[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1194:18)
+    at afterConnectMultiple (node:net:1784:7)
+[2m23:54:46[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /admin/settings/model-defaults[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1194:18)
+    at afterConnectMultiple (node:net:1784:7)
+[2m23:54:52[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /admin/pricing/customer-overrides?page=1&pageSize=10[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1194:18)
+    at afterConnectMultiple (node:net:1784:7)
+[2m23:54:52[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /admin/models/options[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1194:18)
+    at afterConnectMultiple (node:net:1784:7)
+[2m23:54:52[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /admin/customers/options[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1194:18)
+    at afterConnectMultiple (node:net:1784:7)
+[2m23:54:54[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /admin/models?page=1&pageSize=10[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1194:18)
+    at afterConnectMultiple (node:net:1784:7)
+[2m23:54:54[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /admin/settings/model-defaults[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1194:18)
+    at afterConnectMultiple (node:net:1784:7)
+[2m23:54:54[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /admin/models/provider-options[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1194:18)
+    at afterConnectMultiple (node:net:1784:7)
+[2m23:54:54[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /admin/settings/model-defaults[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1194:18)
+    at afterConnectMultiple (node:net:1784:7)
+[2m23:55:53[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /admin/pricing/customer-overrides?page=1&pageSize=10[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1194:18)
+    at afterConnectMultiple (node:net:1784:7)
+[2m23:55:53[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /admin/models/options[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1194:18)
+    at afterConnectMultiple (node:net:1784:7)
+[2m23:55:53[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /admin/customers/options[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1194:18)
+    at afterConnectMultiple (node:net:1784:7)
+[2m23:56:02[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /admin/models?page=1&pageSize=10[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1194:18)
+    at afterConnectMultiple (node:net:1784:7)
+[2m23:56:02[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /admin/settings/model-defaults[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1194:18)
+    at afterConnectMultiple (node:net:1784:7)
+[2m23:56:02[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /admin/models/provider-options[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1194:18)
+    at afterConnectMultiple (node:net:1784:7)
+[2m23:56:02[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /admin/settings/model-defaults[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1194:18)
+    at afterConnectMultiple (node:net:1784:7)
+[2m23:56:19[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /login[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1194:18)
+    at afterConnectMultiple (node:net:1784:7)
+[2m23:57:01[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /get-async-routes[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1194:18)
+    at afterConnectMultiple (node:net:1784:7)
+[2m23:57:01[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /admin/models?page=1&pageSize=10[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1194:18)
+    at afterConnectMultiple (node:net:1784:7)
+[2m23:57:01[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /admin/settings/model-defaults[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1194:18)
+    at afterConnectMultiple (node:net:1784:7)
+[2m23:57:01[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /admin/models/provider-options[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1194:18)
+    at afterConnectMultiple (node:net:1784:7)
+[2m23:57:01[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /admin/settings/model-defaults[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1194:18)
+    at afterConnectMultiple (node:net:1784:7)
+[2m23:57:07[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /get-async-routes[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1194:18)
+    at afterConnectMultiple (node:net:1784:7)
+[2m23:57:07[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /admin/models?page=1&pageSize=10[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1194:18)
+    at afterConnectMultiple (node:net:1784:7)
+[2m23:57:07[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /admin/settings/model-defaults[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1194:18)
+    at afterConnectMultiple (node:net:1784:7)
+[2m23:57:07[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /admin/models/provider-options[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1194:18)
+    at afterConnectMultiple (node:net:1784:7)
+[2m23:57:07[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /admin/settings/model-defaults[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1194:18)
+    at afterConnectMultiple (node:net:1784:7)
+[2m23:57:40[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /get-async-routes[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1194:18)
+    at afterConnectMultiple (node:net:1784:7)
+[2m23:57:40[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /admin/models?page=1&pageSize=10[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1194:18)
+    at afterConnectMultiple (node:net:1784:7)
+[2m23:57:40[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /admin/settings/model-defaults[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1194:18)
+    at afterConnectMultiple (node:net:1784:7)
+[2m23:57:40[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /admin/models/provider-options[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1194:18)
+    at afterConnectMultiple (node:net:1784:7)
+[2m23:57:40[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /admin/settings/model-defaults[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1194:18)
+    at afterConnectMultiple (node:net:1784:7)

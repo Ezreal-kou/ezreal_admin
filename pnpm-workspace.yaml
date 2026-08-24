@@ -1,0 +1,9 @@
+# pnpm 11 只从 pnpm-workspace.yaml 读取非认证/注册表配置（.npmrc 里的 shamefully-hoist 会被静默忽略）
+# shamefullyHoist 等价于 hoist-pattern=* 与 public-hoist-pattern=*，将传递依赖提升到顶层 node_modules
+shamefullyHoist: true
+
+allowBuilds:
+  '@parcel/watcher': true
+  esbuild: true
+  sass: true
+  vue-demi: true

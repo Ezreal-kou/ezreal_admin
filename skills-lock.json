@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "skills": {
+    "element-plus-vue3": {
+      "source": "full-stack-skills/vue-ui-skills",
+      "sourceType": "github",
+      "skillPath": "skills/element-plus-vue3/SKILL.md",
+      "computedHash": "d585c5777ebc04f047b24073fe1551c3882176effc929b29896cc5aa7068ead0"
+    }
+  }
+}
